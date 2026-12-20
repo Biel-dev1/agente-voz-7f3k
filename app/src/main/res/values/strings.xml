@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agente de Voz</string>
+    <string name="acessibilidade_descricao">Lê a tela e toca nos botões para cumprir os pedidos que você faz por voz. Nada é feito com a tela bloqueada nem em apps da lista de bloqueio.</string>
+</resources>
