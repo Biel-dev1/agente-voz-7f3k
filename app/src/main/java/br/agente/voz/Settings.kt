@@ -21,9 +21,9 @@ class Settings(context: Context) {
         )
     }
 
-    var chaveAnthropic: String
-        get() = prefs.getString("chave_anthropic", "") ?: ""
-        set(v) = prefs.edit().putString("chave_anthropic", v.trim()).apply()
+    var chaveGemini: String
+        get() = prefs.getString("chave_gemini", "") ?: ""
+        set(v) = prefs.edit().putString("chave_gemini", v.trim()).apply()
 
     var chavePicovoice: String
         get() = prefs.getString("chave_picovoice", "") ?: ""
@@ -44,7 +44,7 @@ class Settings(context: Context) {
         set(v) = prefs.edit().putString("bloqueados", v.joinToString("\n")).apply()
 
     companion object {
-        const val MODELO_PADRAO = "claude-haiku-5-5"
+        const val MODELO_PADRAO = "gemini-3.8-flash"
         const val PALAVRA_PADRAO = "porcupine"
 
         /** Bancos e carteiras mais comuns no Brasil. Confira os packages dos seus apps. */

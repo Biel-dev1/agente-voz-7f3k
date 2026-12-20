@@ -33,7 +33,7 @@ private fun TelaAjustes() {
     val context = androidx.compose.ui.platform.LocalContext.current
     val ajustes = remember { Settings.get(context) }
 
-    var chaveAnthropic by remember { mutableStateOf(ajustes.chaveAnthropic) }
+    var chaveGemini by remember { mutableStateOf(ajustes.chaveGemini) }
     var chavePicovoice by remember { mutableStateOf(ajustes.chavePicovoice) }
     var modelo by remember { mutableStateOf(ajustes.modelo) }
     var palavra by remember { mutableStateOf(ajustes.palavraAtivacao) }
@@ -53,8 +53,8 @@ private fun TelaAjustes() {
         Text("Agente de Voz — ajustes", style = MaterialTheme.typography.headlineSmall)
 
         OutlinedTextField(
-            value = chaveAnthropic, onValueChange = { chaveAnthropic = it },
-            label = { Text("Chave da Anthropic") }, singleLine = true,
+            value = chaveGemini, onValueChange = { chaveGemini = it },
+            label = { Text("Chave do Gemini (Google AI Studio)") }, singleLine = true,
             visualTransformation = PasswordVisualTransformation(),
             modifier = Modifier.fillMaxWidth(),
         )
@@ -80,7 +80,7 @@ private fun TelaAjustes() {
             minLines = 4, modifier = Modifier.fillMaxWidth(),
         )
         Button(onClick = {
-            ajustes.chaveAnthropic = chaveAnthropic
+            ajustes.chaveGemini = chaveGemini
             ajustes.chavePicovoice = chavePicovoice
             ajustes.modelo = modelo
             ajustes.palavraAtivacao = palavra
