@@ -44,7 +44,7 @@ class Settings(context: Context) {
         set(v) = prefs.edit().putString("bloqueados", v.joinToString("\n")).apply()
 
     companion object {
-        const val MODELO_PADRAO = "claude-opus-5-5"
+        const val MODELO_PADRAO = "claude-haiku-5-5"
         const val PALAVRA_PADRAO = "porcupine"
 
         /** Bancos e carteiras mais comuns no Brasil. Confira os packages dos seus apps. */
